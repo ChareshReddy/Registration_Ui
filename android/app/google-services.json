@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640328702519",
+    "project_id": "registration-ui-d04fc",
+    "storage_bucket": "registration-ui-d04fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640328702519:android:3f339fc5f5b3acaac17db2",
+        "android_client_info": {
+          "package_name": "com.example.registration_ui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA020ftpQH6mJApWEhSceit5T5IPazRS2g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
